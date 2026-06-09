@@ -1,16 +1,88 @@
-## Hi there 👋
+# Cameron Weaver
 
-<!--
-**djcaelum/djcaelum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Producer, developer, and hardware designer building tools for music creation.
 
-Here are some ideas to get you started:
+Founder of **Westmont Sound**, an independent hardware and software initiative focused on Eurorack modules, audio utilities, and creative workflow tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Current Projects
+
+### Westmont Sound
+
+Designing and manufacturing Eurorack modules using KiCad, JLCPCB, and open development workflows.
+
+#### Active Modules
+
+* **EM001 Passive Mult** — 2HP passive multiple
+* **EM002 Buffered Mult** — 2HP precision buffered multiple
+* **EM003 Trigger Finger** *(in development)*
+
+---
+
+### Audio Software
+
+Developing tools for music production, sound design, and workflow optimization.
+
+Current areas of research:
+
+* Ableton Live project analysis
+* Sample slicing and loop manipulation
+* JUCE-based audio software
+* Daisy Seed DSP development
+
+---
+
+### BlueRoom Studio
+
+A collection of production resources, calculators, documentation, and reference material used throughout the creative process.
+
+Tools include:
+
+* Delay calculators
+* Reverb calculators
+* MIDI reference tools
+* Frequency reference utilities
+* Production workflow documentation
+
+---
+
+## Technologies
+
+### Hardware
+
+* KiCad
+* Eurorack Design
+* Analog Electronics
+* PCB Design & Manufacturing
+
+### Software
+
+* Python
+* JUCE
+* Max/MSP
+* Arduino
+* Daisy Seed
+
+### Creative
+
+* Ableton Live
+* Blender
+* Video Production
+* Sound Design
+
+### Infrastructure
+
+* Linux
+* Raspberry Pi
+* Git
+* GitHub
+* Self-Hosted Services
+
+---
+
+## Links
+
+Website: https://djcaelum.com
+
+GitHub: https://github.com/djcaelum
