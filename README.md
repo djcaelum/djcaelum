@@ -1,6 +1,6 @@
 # Cameron Weaver
 
-Producer, developer, and hardware designer building tools for music creation.
+Producer, developer, and designing engineer building tools for music creation.
 
 Founder of **Westmont Sound**, an independent hardware and software initiative focused on Eurorack modules, audio utilities, and creative workflow tools.
 
