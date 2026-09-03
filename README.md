@@ -18,7 +18,7 @@ Designing and manufacturing Eurorack modules using KiCad, JLCPCB, and open devel
 * **EM002 Buffered Mult** — 2HP precision buffered multiple
 * **EM003 Trigger Finger** *(in development)*
 * **EM004 Distortion Drain** *(in development)*
-* 
+
 ---
 
 ### Audio Software
